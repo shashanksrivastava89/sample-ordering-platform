@@ -1,0 +1,12 @@
+This app is deployed by ADC, Acme's internal platform.
+
+- Keep `server.js` as the entrypoint in the project root.
+- Never add an authentication library. Use the existing `currentUser(req)` and
+  `requireUser` helpers for identity.
+- Never write an Azure client ID, tenant ID, GUID, placeholder identity value, or
+  localhost URL into the code.
+- Keep `app.listen(process.env.PORT || 8080, "0.0.0.0")` unchanged.
+- Keep the `/health` endpoint working.
+- One validation path: UI, email actions and assistant all go through server/core.
+- All colors/status/strings come from tokens.css, shared/status-map.js, shared/copy.js.
+- Ports in server/providers are seams: never call SAP/Graph/Foundry directly.

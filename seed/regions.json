@@ -1,0 +1,25 @@
+[
+  {
+    "code": "IN",
+    "name": "India",
+    "currency": "INR",
+    "locales": [
+      "en"
+    ],
+    "timezone": "Asia/Kolkata",
+    "status": "ACTIVE",
+    "approval_basis": "LIST_PRICE"
+  },
+  {
+    "code": "JP",
+    "name": "Japan",
+    "currency": "JPY",
+    "locales": [
+      "ja",
+      "en"
+    ],
+    "timezone": "Asia/Tokyo",
+    "status": "PLANNED",
+    "approval_basis": "LIST_PRICE"
+  }
+]

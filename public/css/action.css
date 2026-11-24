@@ -1,0 +1,142 @@
+/**
+ * action.css — the server-rendered pages: the email confirm page and the dev outbox.
+ *
+ * Kept separate from app.css deliberately. These pages load without the SPA, often on a
+ * phone, from a mail client's in-app browser, and their whole job is to render instantly
+ * and be tappable. They use the same tokens, so they inherit the theme, but they carry
+ * none of the application chrome.
+ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body.action-page {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: var(--fs-4) / var(--lh) var(--font);
+  -webkit-text-size-adjust: 100%;
+}
+
+.action-shell { max-width: 720px; margin: 0 auto; padding: var(--s-5) var(--s-4) var(--s-8); }
+.action-shell--wide { max-width: 1000px; }
+
+.action-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: var(--s-5);
+}
+.action-card + .action-card, .action-card + .mail-frame { margin-top: var(--s-4); }
+
+.action-card h1 { margin: 0 0 var(--s-2); font-size: var(--fs-1); line-height: var(--lh-tight); }
+.action-card p { margin: 0 0 var(--s-3); }
+
+.action-head { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s-4); flex-wrap: wrap; margin-bottom: var(--s-4); }
+.action-eyebrow { font-size: var(--fs-6); color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
+.action-total { text-align: right; }
+.action-total strong { display: block; font-size: var(--fs-2); font-variant-numeric: tabular-nums; }
+.action-total span { font-size: var(--fs-6); color: var(--ink-2); }
+
+.action-consequence {
+  padding: var(--s-3); border-radius: var(--r-input);
+  background: var(--surface-2); color: var(--ink); font-size: var(--fs-5);
+}
+.action-consequence--reject { background: none; padding: 0 var(--s-3); color: var(--ink-2); font-size: var(--fs-6); }
+
+.action-label { display: block; margin: var(--s-4) 0 var(--s-1); font-size: var(--fs-6); font-weight: 700; color: var(--ink-2); text-transform: uppercase; letter-spacing: .04em; }
+.action-help { margin: 0 0 var(--s-2); font-size: var(--fs-6); color: var(--ink-2); }
+
+.action-card textarea {
+  width: 100%; padding: var(--s-2) var(--s-3);
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--line-strong); border-radius: var(--r-input);
+  font: inherit; resize: vertical;
+}
+.action-card textarea[aria-invalid="true"] { border-color: var(--bad); }
+
+.action-error { color: var(--bad); font-weight: 700; font-size: var(--fs-6); }
+
+/* Approvers act from phones: full-width, 44px minimum, thumb-reachable. */
+.action-buttons { display: flex; gap: var(--s-3); margin: var(--s-4) 0; flex-wrap: wrap; }
+.action-buttons .btn { flex: 1 1 180px; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: 44px; padding: 0 var(--s-5);
+  border: 1px solid var(--line-strong); border-radius: var(--r-input);
+  background: var(--surface); color: var(--ink);
+  font: 700 var(--fs-3) / 1 var(--font); text-decoration: none; cursor: pointer;
+}
+.btn--ok { background: var(--ok); border-color: var(--ok); color: var(--on-accent); }
+.btn--bad { background: var(--bad); border-color: var(--bad); color: var(--on-accent); }
+.btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.action-review { margin-top: var(--s-5); }
+/* The mail markup inside is table-based with its own light palette; let it scroll rather
+   than forcing it to reflow. */
+.action-review table { max-width: 100%; }
+.action-review { overflow-x: auto; }
+
+.action-notice[data-tone="ok"] { border-left: 4px solid var(--ok); }
+.action-notice[data-tone="bad"] { border-left: 4px solid var(--bad); }
+.action-notice[data-tone="wait"] { border-left: 4px solid var(--wait); }
+.action-notice[data-tone="muted"] { border-left: 4px solid var(--line-strong); }
+
+.action-detail { color: var(--ink-2); font-size: var(--fs-5); }
+.action-links { margin-top: var(--s-4); font-size: var(--fs-5); }
+.action-links a { color: var(--info); }
+
+/* ------------------------------------------------------------- dev outbox */
+
+.outbox { width: 100%; border-collapse: collapse; font-size: var(--fs-5); margin-top: var(--s-4); }
+.outbox th, .outbox td { padding: var(--s-2); text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+.outbox th { color: var(--ink-2); font-size: var(--fs-6); text-transform: uppercase; letter-spacing: .04em; }
+.outbox .dim { color: var(--ink-2); font-size: var(--fs-6); }
+
+.pill { display: inline-block; padding: 2px 8px; border-radius: var(--r-chip); font-size: var(--fs-6); font-weight: 700; background: var(--chip-muted-bg); color: var(--ink-2); }
+.pill--info { background: var(--chip-info-bg); color: var(--info); }
+.pill--wait { background: var(--chip-wait-bg); color: var(--wait); }
+
+.mail-meta { display: grid; grid-template-columns: max-content 1fr; gap: var(--s-1) var(--s-4); font-size: var(--fs-5); margin: 0 0 var(--s-3); }
+.mail-meta dt { color: var(--ink-2); }
+.mail-meta dd { margin: 0; }
+
+.mail-frame { width: 100%; height: 78vh; border: 1px solid var(--line); border-radius: var(--r-card); background: #fff; }
+
+.empty { padding: var(--s-6); text-align: center; color: var(--ink-2); border: 1px dashed var(--line-strong); border-radius: var(--r-card); margin-top: var(--s-4); }
+.empty strong { color: var(--ink); }
+.mono { font-family: ui-monospace, Consolas, monospace; font-size: var(--fs-6); }
+.dim { color: var(--ink-2); }
+
+/* What changed since the round this person last read. Above the form, because somebody
+   opening this for the second time on the same reference needs it before the detail. */
+.action-round {
+  margin: 0 0 var(--s-4); padding: var(--s-3) var(--s-4);
+  background: var(--chip-info-bg); border-radius: var(--r-card);
+}
+.action-round h2 { margin: 0; font-size: var(--fs-5); color: var(--info); }
+.action-round blockquote {
+  margin: var(--s-2) 0 0; padding-left: var(--s-3);
+  border-left: 3px solid var(--info); color: var(--ink); white-space: pre-wrap;
+}
+.action-diff { width: 100%; border-collapse: collapse; margin-top: var(--s-3); font-size: var(--fs-6); }
+.action-diff th { text-align: left; color: var(--ink-2); font-weight: 700; padding: 0 var(--s-3) var(--s-1) 0; }
+.action-diff td { padding: var(--s-1) var(--s-3) var(--s-1) 0; vertical-align: top; }
+.action-diff__before { color: var(--ink-2); text-decoration: line-through; }
+.action-diff__after { color: var(--ink); font-weight: 700; }
+
+/*
+  Phones — which is where most of these pages are opened, from a mail client on the move.
+
+  The decision buttons stack at full width so neither is a stretch for a thumb, and the
+  request underneath lets long values wrap. The mail markup it shows is table-based with
+  inline styles written for Outlook, so wrapping has to be insisted on; what still cannot fit
+  — an item table seven columns wide — scrolls inside its own box rather than the page.
+*/
+@media (max-width: 760px) {
+  .action-shell { padding: var(--s-3) var(--s-3) var(--s-6); }
+  .action-card { padding: var(--s-4); }
+  .action-card h1 { font-size: var(--fs-2); }
+  .action-buttons .btn { flex: 1 1 100%; }
+  .action-review td { white-space: normal !important; overflow-wrap: anywhere; }
+}

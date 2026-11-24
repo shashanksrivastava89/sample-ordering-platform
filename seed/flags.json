@@ -1,0 +1,55 @@
+[
+  {
+    "region": "IN",
+    "key": "assistant.enabled",
+    "label": "AI assistant",
+    "value": false,
+    "locked": true,
+    "locked_reason": "No model endpoint is provisioned. Blocked on checkpoint H9 (Foundry key).",
+    "description": "Shows the assistant panel and the inline assists. Everything works manually without it."
+  },
+  {
+    "region": "IN",
+    "key": "mail.provider",
+    "label": "Mail delivery",
+    "value": "dev",
+    "options": ["dev", "graph"],
+    "locked": true,
+    "locked_reason": "Graph sendMail consent not granted. Blocked on checkpoint H9.",
+    "description": "Where approval mail goes. 'dev' keeps everything in the in-app outbox with working action links."
+  },
+  {
+    "region": "IN",
+    "key": "closure_verifier",
+    "label": "SAP closure verification",
+    "value": false,
+    "locked": true,
+    "locked_reason": "No SAP access. Blocked on checkpoint H9 (earliest Q4).",
+    "description": "When on, order and outbound status come from SAP and CS stops recording the SO number by hand."
+  },
+  {
+    "region": "IN",
+    "key": "sync.watcher",
+    "label": "Scheduled master-data sync",
+    "value": false,
+    "locked": true,
+    "locked_reason": "OneDrive Files.Read consent not granted. Blocked on checkpoint H9.",
+    "description": "Watches the shared folder weekly instead of waiting for a manual upload."
+  },
+  {
+    "region": "IN",
+    "key": "reminders.enabled",
+    "label": "Approval reminders",
+    "value": true,
+    "locked": false,
+    "description": "Nudges an approver after the SLA elapses."
+  },
+  {
+    "region": "IN",
+    "key": "telemetry.adoption",
+    "label": "Adoption telemetry",
+    "value": true,
+    "locked": false,
+    "description": "Records how each request was entered (manual, inline assist, assistant) for adoption reporting."
+  }
+]

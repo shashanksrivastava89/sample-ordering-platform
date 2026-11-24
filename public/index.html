@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Ordering</title>
+<meta name="description" content="Raise, approve and track non-valued sample orders.">
+<meta name="color-scheme" content="light dark">
+
+<!-- Acme design system tokens, then the application layer on top. -->
+<link rel="stylesheet" href="/ds/styles.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/app.css">
+
+<!--
+  The application design uses Instrument Sans (the corporate PPT standard locks Arial;
+  the app design overrides it). Loaded with display=swap and a Helvetica/Arial fallback,
+  so a blocked webfont still renders on-brand rather than blank.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23007A33'/><text x='16' y='23' font-family='Arial' font-size='17' font-weight='bold' fill='white' text-anchor='middle'>N</text></svg>">
+
+<script>
+  /**
+   * Theme, applied before first paint.
+   *
+   * This runs inline and synchronously on purpose: doing it in a module would leave a
+   * flash of light theme on a dark-mode machine while the module graph loads. The rule
+   * matches theme.js exactly — an explicit stored choice wins, otherwise follow the
+   * system — and the server-rendered approval pages read the same key.
+   */
+  (function () {
+    try {
+      var pref = localStorage.getItem('nvf.theme');
+      var dark = pref === 'dark'
+        || (pref !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+</head>
+<body>
+<div id="root">
+  <div class="loading" role="status">
+    <span class="spinner" aria-hidden="true"></span>
+    <span>Loading…</span>
+  </div>
+</div>
+
+<noscript>
+  <div style="padding:24px;font:14px Arial,sans-serif">
+    This application needs JavaScript. Approval links sent by email work without it —
+    open the link in your approval email to approve or reject.
+  </div>
+</noscript>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>

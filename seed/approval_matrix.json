@@ -1,0 +1,3680 @@
+{
+  "region": "IN",
+  "removals": [],
+  "levels": [
+    {
+      "key": "sales_admin",
+      "header": "Sales Admin",
+      "kind": "REVIEWER",
+      "code": "SA",
+      "title": "Sales admin review",
+      "seq": 1,
+      "band": {
+        "min_usd": null,
+        "max_usd": null,
+        "label": null
+      },
+      "applies_from_usd": 0,
+      "band_ceiling_usd": null
+    },
+    {
+      "key": "L1_sales_manager",
+      "header": "➋ Sales Manager",
+      "kind": "APPROVER",
+      "code": "L1",
+      "title": "Sales manager",
+      "seq": 2,
+      "band": {
+        "min_usd": null,
+        "max_usd": null,
+        "label": null
+      },
+      "applies_from_usd": 0,
+      "band_ceiling_usd": null
+    },
+    {
+      "key": "L2_divisional_head",
+      "header": "➌ Divisonal Head",
+      "kind": "APPROVER",
+      "code": "L2",
+      "title": "Divisional head",
+      "seq": 3,
+      "band": {
+        "min_usd": null,
+        "max_usd": 25000,
+        "label": "< $25000"
+      },
+      "applies_from_usd": 0,
+      "band_ceiling_usd": 25000
+    },
+    {
+      "key": "L3_director",
+      "header": "Director",
+      "kind": "APPROVER",
+      "code": "L3",
+      "title": "Director",
+      "seq": 4,
+      "band": {
+        "min_usd": 25000,
+        "max_usd": 100000,
+        "label": "> $25000 - < $100000"
+      },
+      "applies_from_usd": 25000,
+      "band_ceiling_usd": 100000
+    },
+    {
+      "key": "L3_fin_partner_A2",
+      "header": "Div. Controller/Fin. Partner (A2)",
+      "kind": "APPROVER",
+      "code": "L3F",
+      "title": "Finance partner",
+      "seq": 5,
+      "band": {
+        "min_usd": 25000,
+        "max_usd": 100000,
+        "label": "> $25000 - < $100000"
+      },
+      "applies_from_usd": 25000,
+      "band_ceiling_usd": 100000
+    }
+  ],
+  "informed": [
+    {
+      "key": "cs_rep",
+      "header": "Customer Service Rep",
+      "title": "Customer service rep"
+    },
+    {
+      "key": "cs_admin",
+      "header": "Customer Service Admin",
+      "title": "Customer service admin"
+    }
+  ],
+  "band_interpretation": "CUMULATIVE",
+  "band_ceiling_usd": 100000,
+  "columns": [
+    {
+      "key": "sr_no",
+      "kind": "CONTEXT",
+      "canonical": "Sr. No",
+      "header": "Sr. No"
+    },
+    {
+      "key": "group",
+      "kind": "CONTEXT",
+      "canonical": "Group",
+      "fill": true,
+      "header": "Group"
+    },
+    {
+      "key": "sub_group",
+      "kind": "CONTEXT",
+      "canonical": "Sub Group",
+      "fill": true,
+      "header": "Sub Group"
+    },
+    {
+      "key": "region_zone",
+      "kind": "CONTEXT",
+      "canonical": "Region",
+      "fill": true,
+      "header": "Region"
+    },
+    {
+      "key": "requester",
+      "kind": "REQUESTER",
+      "canonical": "➊ Sales Reps or Requester",
+      "header": "➊ Sales Reps or Requester"
+    },
+    {
+      "key": "sales_admin",
+      "kind": "REVIEWER",
+      "canonical": "Sales Admin",
+      "title": "Sales admin review",
+      "header": "Sales Admin"
+    },
+    {
+      "key": "L1_sales_manager",
+      "kind": "APPROVER",
+      "canonical": "➋ Sales Manager",
+      "code": "L1",
+      "title": "Sales manager",
+      "header": "➋ Sales Manager"
+    },
+    {
+      "key": "L2_divisional_head",
+      "kind": "APPROVER",
+      "canonical": "➌ Divisional Head",
+      "code": "L2",
+      "title": "Divisional head",
+      "header": "➌ Divisonal Head"
+    },
+    {
+      "key": "L3_director",
+      "kind": "APPROVER",
+      "canonical": "Director",
+      "code": "L3",
+      "title": "Director",
+      "header": "Director"
+    },
+    {
+      "key": "L3_fin_partner_A2",
+      "kind": "APPROVER",
+      "canonical": "Div. Controller/Fin. Partner (A2)",
+      "code": "L3F",
+      "title": "Finance partner",
+      "header": "Div. Controller/Fin. Partner (A2)"
+    },
+    {
+      "key": "cs_rep",
+      "kind": "INFORMED",
+      "canonical": "Customer Service Rep",
+      "title": "Customer service rep",
+      "header": "Customer Service Rep"
+    },
+    {
+      "key": "cs_admin",
+      "kind": "INFORMED",
+      "canonical": "Customer Service Admin",
+      "title": "Customer service admin",
+      "header": "Customer Service Admin"
+    }
+  ],
+  "rows": [
+    {
+      "sheet_row": 3,
+      "region": "IN",
+      "sr_no": "1",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "South",
+      "requester": "jairaj_ware@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 4,
+      "region": "IN",
+      "sr_no": "2",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "South",
+      "requester": "muniappan_m@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 5,
+      "region": "IN",
+      "sr_no": "3",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "South",
+      "requester": "wriddhish_ware_thomson@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 6,
+      "region": "IN",
+      "sr_no": "4",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "South",
+      "requester": "ranbir_barrqushi@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 7,
+      "region": "IN",
+      "sr_no": "5",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "South",
+      "requester": "balendra_gillies@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 8,
+      "region": "IN",
+      "sr_no": "6",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "gerard_grennan@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 9,
+      "region": "IN",
+      "sr_no": "7",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "balendra_gillies@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 10,
+      "region": "IN",
+      "sr_no": "8",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "kirsty_skinner@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 11,
+      "region": "IN",
+      "sr_no": "9",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "tatanakul_mahmood@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 12,
+      "region": "IN",
+      "sr_no": "10",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "clodagh_laurensonhennessey@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 13,
+      "region": "IN",
+      "sr_no": "11",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "sheila_keary@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 14,
+      "region": "IN",
+      "sr_no": "12",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "osha_keary@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 15,
+      "region": "IN",
+      "sr_no": "13",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "constance_condron@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 16,
+      "region": "IN",
+      "sr_no": "14",
+      "group": "LSG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "zayan_nugent@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "feargal_butala@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 17,
+      "region": "IN",
+      "sr_no": "15",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "beauden_ganga_kerlin@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 18,
+      "region": "IN",
+      "sr_no": "16",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "tama_lardner@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 19,
+      "region": "IN",
+      "sr_no": "17",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "judy_santos@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gaurang_kirstin@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 20,
+      "region": "IN",
+      "sr_no": "18",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "West",
+      "requester": "idika_crawford@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 21,
+      "region": "IN",
+      "sr_no": "19",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "North",
+      "requester": "arran_butala@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 22,
+      "region": "IN",
+      "sr_no": "20",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "North",
+      "requester": "kalpit_keary@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "kirsten_hickey@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 23,
+      "region": "IN",
+      "sr_no": "21",
+      "group": "LSG",
+      "sub_group": "FAS",
+      "region_zone": "East",
+      "requester": "leigh_carlson@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "mcknightsudiksha_uppal@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "rachael_butala@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "india_orderservice@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 24,
+      "region": "IN",
+      "sr_no": "22",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "tiarna_subramaniam_carton@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 25,
+      "region": "IN",
+      "sr_no": "23",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "tiarna_subramaniam_carton@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 26,
+      "region": "IN",
+      "sr_no": "24",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "ati_lunny_ware@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 27,
+      "region": "IN",
+      "sr_no": "25",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "ati_lunny_ware@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 28,
+      "region": "IN",
+      "sr_no": "26",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "valerieharding_jimenez@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 29,
+      "region": "IN",
+      "sr_no": "27",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-1",
+      "requester": "valerieharding_jimenez@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 30,
+      "region": "IN",
+      "sr_no": "28",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "zakalana_roth@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 31,
+      "region": "IN",
+      "sr_no": "29",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "zakalana_roth@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 32,
+      "region": "IN",
+      "sr_no": "30",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "l_stacey_joshi@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 33,
+      "region": "IN",
+      "sr_no": "31",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "l_stacey_joshi@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 34,
+      "region": "IN",
+      "sr_no": "32",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "vinoth_s@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 35,
+      "region": "IN",
+      "sr_no": "33",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "South-2",
+      "requester": "vinoth_s@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 36,
+      "region": "IN",
+      "sr_no": "34",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "anamika_lahiffe@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 37,
+      "region": "IN",
+      "sr_no": "35",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "anamika_lahiffe@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 38,
+      "region": "IN",
+      "sr_no": "36",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "tonya_mannix@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 39,
+      "region": "IN",
+      "sr_no": "37",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "tonya_mannix@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 40,
+      "region": "IN",
+      "sr_no": "38",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "fernando_wilkins@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 41,
+      "region": "IN",
+      "sr_no": "39",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "West",
+      "requester": "fernando_wilkins@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 42,
+      "region": "IN",
+      "sr_no": "40",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "tama_hendricks@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 43,
+      "region": "IN",
+      "sr_no": "41",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "tama_hendricks@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 44,
+      "region": "IN",
+      "sr_no": "42",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "tiare_tomlinson@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 45,
+      "region": "IN",
+      "sr_no": "43",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "tiare_tomlinson@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 46,
+      "region": "IN",
+      "sr_no": "44",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "kyla_keown@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 47,
+      "region": "IN",
+      "sr_no": "45",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "kyla_keown@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 48,
+      "region": "IN",
+      "sr_no": "46",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "anamika_dornan@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 49,
+      "region": "IN",
+      "sr_no": "47",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "anamika_dornan@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 50,
+      "region": "IN",
+      "sr_no": "48",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "zayan_parkinson@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 51,
+      "region": "IN",
+      "sr_no": "49",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "North",
+      "requester": "zayan_parkinson@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 52,
+      "region": "IN",
+      "sr_no": "50",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "ridhi_ahluwalia@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 53,
+      "region": "IN",
+      "sr_no": "51",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "ridhi_ahluwalia@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 54,
+      "region": "IN",
+      "sr_no": "52",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "jayne_roe@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 55,
+      "region": "IN",
+      "sr_no": "53",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "East",
+      "requester": "jayne_roe@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "beauden_vasquez@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 56,
+      "region": "IN",
+      "sr_no": "54",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "KAM",
+      "requester": "tiare_ware_keary@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 57,
+      "region": "IN",
+      "sr_no": "55",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "KAM",
+      "requester": "tiare_ware_keary@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 58,
+      "region": "IN",
+      "sr_no": "56",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "KAM",
+      "requester": "azadfadden_n@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "gogan_boylan@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 59,
+      "region": "IN",
+      "sr_no": "57",
+      "group": "CDG",
+      "sub_group": "Sales",
+      "region_zone": "KAM",
+      "requester": "azadfadden_n@example.com",
+      "lane": 1,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "NAMED",
+          "people": [
+            "hritik_bowman@example.com"
+          ]
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "reva_sheane@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 60,
+      "region": "IN",
+      "sr_no": "58",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "bijoy_p@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 61,
+      "region": "IN",
+      "sr_no": "59",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "mollie_prashad@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 62,
+      "region": "IN",
+      "sr_no": "60",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "annie_carleton@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 63,
+      "region": "IN",
+      "sr_no": "61",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "South",
+      "requester": "laoise_luddy@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 64,
+      "region": "IN",
+      "sr_no": "62",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "North",
+      "requester": "zayan_srivastava@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "anamika_cournane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 65,
+      "region": "IN",
+      "sr_no": "63",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "North",
+      "requester": "terri_conneely@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "anamika_cournane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 66,
+      "region": "IN",
+      "sr_no": "64",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "East",
+      "requester": "asher_shieldsrosales@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "anamika_cournane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 67,
+      "region": "IN",
+      "sr_no": "65",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "East",
+      "requester": "eli_dhar@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "anamika_cournane@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "leigh_corcoran@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 68,
+      "region": "IN",
+      "sr_no": "66",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "West",
+      "requester": "rexhailey_moffit@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 69,
+      "region": "IN",
+      "sr_no": "67",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "West",
+      "requester": "gautam_gorman@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    },
+    {
+      "sheet_row": 70,
+      "region": "IN",
+      "sr_no": "68",
+      "group": "CDG",
+      "sub_group": "FAS",
+      "region_zone": "West",
+      "requester": "ishaan_ware@example.com",
+      "lane": 0,
+      "operation": null,
+      "levels": {
+        "sales_admin": {
+          "state": "SKIPPED",
+          "people": [],
+          "notation": "N/A"
+        },
+        "L1_sales_manager": {
+          "state": "NAMED",
+          "people": [
+            "m_stacey_ware@example.com"
+          ]
+        },
+        "L2_divisional_head": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_director": {
+          "state": "NAMED",
+          "people": [
+            "manus_ware@example.com"
+          ]
+        },
+        "L3_fin_partner_A2": {
+          "state": "NAMED",
+          "people": [
+            "kailun_ong@example.com"
+          ]
+        }
+      },
+      "informed": {
+        "cs_rep": [
+          "mahi_lowe@example.com"
+        ],
+        "cs_admin": [
+          "nikita_butala@example.com"
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "HEADER_ALIAS",
+      "field": "L2_divisional_head",
+      "message": "Column \"➌ Divisonal Head\" was read as \"➌ Divisional Head\"."
+    }
+  ],
+  "stats": {
+    "rows": 68,
+    "skipped": 2,
+    "groups": [
+      "LSG",
+      "CDG"
+    ],
+    "sub_groups": [
+      "Sales",
+      "FAS"
+    ],
+    "zones": [
+      "South",
+      "East",
+      "West",
+      "North",
+      "South-1",
+      "South-2",
+      "KAM"
+    ],
+    "people": 67
+  },
+  "source": {
+    "file": "Approval_Workflow_Meeting_template_improved.xlsx",
+    "imported_by": "scripts/rebuild-matrix-from-received.mjs",
+    "corrections": [
+      "Gaurang Nanhini → MSri Kirstin"
+    ],
+    "identity": "email",
+    "note": "Parsed from the sheet as received, with the confirmed corrections applied. The workbook beside this seed is the platform’s own export of it, which is what a steward downloads and uploads back."
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+app.zip
+*.log
+snapshots/
+.DS_Store
+
+# Local-only connection strings. Never committed.
+.env.local
+.tmp/
+.env.dbpw
+.venv/
+venv/
+dist/
+build/
+coverage/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+.storage*/
+dist-scenarios/
+*.tsbuildinfo
+test-results/
+playwright-report/
+!.env.example
+!**/.env.example
+!**/.env.*.example

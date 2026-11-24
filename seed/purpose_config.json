@@ -1,0 +1,149 @@
+[
+  {
+    "purpose": "ICCR with credit",
+    "order_type": "S01",
+    "sales_office": "INSLx (customer BP)",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "Answers an existing invoice, so it asks for the case and the original invoice. The paper form named sales support manager, CTS manager and commercial head here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ],
+    "requires_invoice": true
+  },
+  {
+    "purpose": "Local Warranty",
+    "order_type": "S06",
+    "sales_office": "INWA",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "The paper form named sales support manager, CTS manager, commercial head here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ],
+    "requires_invoice": true
+  },
+  {
+    "purpose": "Samples",
+    "order_type": "S05",
+    "sales_office": "INSO",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "The paper form named commercial or service head, finance co-approver here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ]
+  },
+  {
+    "purpose": "Reagent rental kits",
+    "order_type": "S07",
+    "sales_office": "INSLx (customer BP)",
+    "required_fields": [
+      "rr_contract_number"
+    ],
+    "line_fields": [],
+    "note": "maps to SAP reference field The paper form named commercial head here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ],
+    "requires_invoice": true
+  },
+  {
+    "purpose": "Reagent rental placement",
+    "order_type": "S07",
+    "sales_office": "INRR",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "The paper form named commercial head here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ],
+    "requires_invoice": true
+  },
+  {
+    "purpose": "Logistics related replacement",
+    "order_type": "S01",
+    "sales_office": "INSLx (customer BP)",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "The paper form named logistics manager here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ],
+    "requires_invoice": true
+  },
+  {
+    "purpose": "Registration Evaluation",
+    "order_type": "S05",
+    "sales_office": "INSO (INC-0000000)",
+    "required_fields": [
+      "nib_testing_code"
+    ],
+    "optional_fields": [
+      "nib_awb_number",
+      "nib_inbound_invoice_number"
+    ],
+    "line_fields": [
+      "lot_number",
+      "mfg_date",
+      "expiry"
+    ],
+    "note": "NIB. Named fields rather than the whole form: on 8 Sep Nikita said a case number has no place on a sample and Gogan could not read \"NIB testing code\", so this purpose now lists what it uses. Per item it needs the lot, the manufacturing date and the expiry, all three mandatory (Gogan and Nikita, 8 Sep) — a kit for batch release cannot be identified without them. The airway bill and inbound invoice are for the logistics desk and stay optional; they arrive after the request. The NIB request itself is a separate discussion (Jorja, 20 Aug) and its approval specifics are not modelled yet. The paper form named RAQA manager here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ]
+  },
+  {
+    "purpose": "Internal Training",
+    "order_type": "S01",
+    "sales_office": "INSLx (customer BP)",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "sold-to uses internal 9-series convention The paper form named sales support manager, commercial head, service head here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ]
+  },
+  {
+    "purpose": "Marketing",
+    "order_type": "S05",
+    "sales_office": "INSO",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "The paper form named marketing head, finance co-approver here; approvers now come only from the approval matrix.",
+    "source": "NVF Form.xlsx > Table (OPS-QR-05 / TMQ-QR-023)",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ]
+  },
+  {
+    "purpose": "Demo inventory consumables (<$5k FA rule)",
+    "order_type": "TBC",
+    "sales_office": "TBC",
+    "required_fields": [],
+    "line_fields": [],
+    "note": "NEW purpose agreed in 30-Jul discussion; order type & office pending RAQA (Niharika) + CS (Raj) confirmation The paper form named commercial head here; approvers now come only from the approval matrix.",
+    "source": "India discussion 30 Jul",
+    "divisions": [
+      "LSG",
+      "CDG"
+    ]
+  }
+]

@@ -1,0 +1,232 @@
+/**
+ * tokens.css — the application layer over the Acme design system.
+ *
+ * A faithful port of the `<style>` block in "Sample Ordering v6.dc.html" — the design
+ * that was presented and signed off — plus a set of semantic aliases so components
+ * written against `--ink` / `--line` / `--ok` keep working unchanged.
+ *
+ * Load order matters: public/ds/styles.css (the Acme DS tokens) comes first and owns
+ * the brand palette; this file layers the *application* palette on top — the six zone
+ * hues, the NVF red, the AI teal and the dark theme.
+ *
+ * Two things here follow v6 rather than the written handoff, because v6 is what
+ * stakeholders actually saw:
+ *
+ *   AI is **teal** (`--ai-ink`), not purple. The handoff asked for purple so that AI and
+ *   system output could never be confused; v6 meets the same requirement with teal and
+ *   gives purple to the "decide" zone. Both stay distinct, and the demo matches.
+ *
+ *   Type is **Instrument Sans**, not Arial. The corporate PPT standard locks Arial, but
+ *   the application design overrides it. The fallback stack degrades to Helvetica then
+ *   Arial, so a blocked webfont still lands on-brand.
+ */
+
+:root {
+  /* Native controls — date pickers, scrollbars — follow the app theme, not the OS. */
+  color-scheme: light;
+
+  --font-sans: "Instrument Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-body: var(--font-sans);
+  --font-heading: var(--font-sans);
+
+  --ink: #16191A;
+  --ink-soft: #414B4D;
+  --ink-muted: #5C6669;
+  --brand-green-deep: #00622D;
+  --text-heading: #16191A;
+  --text-body: #16191A;
+  --text-muted: #414B4D;
+  --text-subtle: #5C6669;
+  --status-warning: #8A6207;
+
+  --nvf-red: #C8412E;
+  --nvf-red-deep: #A5321F;
+  --nvf-red-surface: #FDF0EE;
+  --nvf-red-border: #F3CFC8;
+
+  --ai-ink: #0E6C7F;
+  --ai-surface: #E9F7FA;
+  --ai-border: #9AD3E0;
+
+  /* Zone hues — one per functional area, applied through [data-area]. */
+  --hue-create: #00622D; --hue-create-surface: #E4F4EB; --hue-create-border: #A9DEC2;
+  --hue-track:  #1B5E8C; --hue-track-surface:  #E8F1F8; --hue-track-border:  #B9D5E9;
+  --hue-decide: #5B4B9A; --hue-decide-surface: #EFEBF9; --hue-decide-border: #CCC1EA;
+  --hue-order:  #0A5F52; --hue-order-surface:  #E3F4F1; --hue-order-border:  #AEDDD5;
+  --hue-data:   #8A4A0C; --hue-data-surface:   #FBEFE2; --hue-data-border:   #EFD2B2;
+  --hue-audit:  #46555C; --hue-audit-surface:  #EDF1F2; --hue-audit-border:  #C9D5D9;
+
+  --status-success: #00622D;
+  --surface-warn: #FFF9DD;
+}
+
+/* --------------------------------------------------------------- zone areas */
+
+[data-area] {
+  --page-hue: var(--hue-create);
+  --page-hue-surface: var(--hue-create-surface);
+  --page-hue-border: var(--hue-create-border);
+  --page-wash: #F6FBF8;
+}
+[data-area="track"]  { --page-hue: var(--hue-track);  --page-hue-surface: var(--hue-track-surface);  --page-hue-border: var(--hue-track-border);  --page-wash: #F5F8FC; }
+[data-area="decide"] { --page-hue: var(--hue-decide); --page-hue-surface: var(--hue-decide-surface); --page-hue-border: var(--hue-decide-border); --page-wash: #F8F6FD; }
+[data-area="csq"]    { --page-hue: var(--hue-order);  --page-hue-surface: var(--hue-order-surface);  --page-hue-border: var(--hue-order-border);  --page-wash: #F4FAF9; }
+[data-area="stew"]   { --page-hue: var(--hue-data);   --page-hue-surface: var(--hue-data-surface);   --page-hue-border: var(--hue-data-border);   --page-wash: #FDF8F1; }
+[data-area="audit"]  { --page-hue: var(--hue-audit);  --page-hue-surface: var(--hue-audit-surface);  --page-hue-border: var(--hue-audit-border);  --page-wash: #F5F8F9; }
+[data-theme="dark"][data-area] { --page-wash: #0F1314; }
+
+/* ---------------------------------------------------------------- dark theme */
+
+:root[data-theme="dark"] {
+  --white: #1A1F20;
+  --surface-app: #101415;
+  --surface-page: #1A1F20;
+  --surface-card: #1A1F20;
+  --neutral-100: #1F2425; --neutral-150: #23292A; --neutral-200: #2A3132;
+  --neutral-300: #2E3536; --neutral-400: #414A4B;
+  --border-subtle: #2E3536; --border-strong: #414A4B;
+
+  --ink: #F3F6F5; --ink-soft: #C7D0CE; --ink-muted: #A3ADAB;
+  --text-heading: #F3F6F5; --text-body: #F3F6F5; --text-muted: #C7D0CE; --text-subtle: #A3ADAB;
+
+  --brand-green: #00B85A; --brand-green-deep: #4FD991; --brand-green-tint: #12351F;
+  --status-warning: #F0BE4E; --surface-warn: #302713; --status-success: #3BD285;
+
+  --hue-create: #3BD285; --hue-create-surface: #12351F; --hue-create-border: #1E5233;
+  --hue-track:  #6FB5E4; --hue-track-surface:  #14252F; --hue-track-border:  #23404F;
+  --hue-decide: #A895E8; --hue-decide-surface: #1E1A2E; --hue-decide-border: #342C4C;
+  --hue-order:  #4FCBB6; --hue-order-surface:  #122A27; --hue-order-border:  #1E4540;
+  --hue-data:   #E39A55; --hue-data-surface:   #2C1F13; --hue-data-border:   #4A3520;
+  --hue-audit:  #9FB0B6; --hue-audit-surface:  #1D2325; --hue-audit-border:  #333C3F;
+
+  --nvf-red: #E4634C; --nvf-red-deep: #F08A76; --nvf-red-surface: #2E1A16; --nvf-red-border: #4A2A23;
+  --ai-ink: #6FC6DA; --ai-surface: #12292F; --ai-border: #2C4E57;
+
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.5);
+  --shadow-md: 0 4px 14px rgba(0,0,0,.55);
+  --shadow-lg: 0 12px 34px rgba(0,0,0,.6);
+  color-scheme: dark;
+}
+
+/* System preference, unless an explicit light choice overrides it. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --white: #1A1F20;
+    --surface-app: #101415;
+    --surface-page: #1A1F20;
+    --surface-card: #1A1F20;
+    --neutral-100: #1F2425; --neutral-150: #23292A; --neutral-200: #2A3132;
+    --neutral-300: #2E3536; --neutral-400: #414A4B;
+    --border-subtle: #2E3536; --border-strong: #414A4B;
+
+    --ink: #F3F6F5; --ink-soft: #C7D0CE; --ink-muted: #A3ADAB;
+    --text-heading: #F3F6F5; --text-body: #F3F6F5; --text-muted: #C7D0CE; --text-subtle: #A3ADAB;
+
+    --brand-green: #00B85A; --brand-green-deep: #4FD991; --brand-green-tint: #12351F;
+    --status-warning: #F0BE4E; --surface-warn: #302713; --status-success: #3BD285;
+
+    --hue-create: #3BD285; --hue-create-surface: #12351F; --hue-create-border: #1E5233;
+    --hue-track:  #6FB5E4; --hue-track-surface:  #14252F; --hue-track-border:  #23404F;
+    --hue-decide: #A895E8; --hue-decide-surface: #1E1A2E; --hue-decide-border: #342C4C;
+    --hue-order:  #4FCBB6; --hue-order-surface:  #122A27; --hue-order-border:  #1E4540;
+    --hue-data:   #E39A55; --hue-data-surface:   #2C1F13; --hue-data-border:   #4A3520;
+    --hue-audit:  #9FB0B6; --hue-audit-surface:  #1D2325; --hue-audit-border:  #333C3F;
+
+    --nvf-red: #E4634C; --nvf-red-deep: #F08A76; --nvf-red-surface: #2E1A16; --nvf-red-border: #4A2A23;
+    --ai-ink: #6FC6DA; --ai-surface: #12292F; --ai-border: #2C4E57;
+
+    --shadow-sm: 0 1px 2px rgba(0,0,0,.5);
+    --shadow-md: 0 4px 14px rgba(0,0,0,.55);
+    --shadow-lg: 0 12px 34px rgba(0,0,0,.6);
+    color-scheme: dark;
+  }
+}
+
+/* ------------------------------------------------------- semantic aliases */
+/**
+ * Components were written against these names. Pointing them at the v6 palette re-skins
+ * the whole application without editing a single screen, and keeps one place to look
+ * when a colour has to change.
+ */
+:root {
+  --bg: var(--surface-app);
+  --surface: var(--white);
+  --surface-2: var(--neutral-100);
+  --surface-3: var(--neutral-200);
+
+  --ink-2: var(--ink-soft);
+  --ink-3: var(--ink-muted);
+  --line: var(--border-subtle);
+  --line-strong: var(--border-strong);
+
+  --brand: var(--brand-green);
+  --brand-ink: var(--brand-green-deep);
+
+  --ok: var(--status-success);
+  --wait: var(--status-warning);
+  --bad: var(--nvf-red);
+  --info: var(--hue-track);
+  --ai: var(--ai-ink);
+
+  --chip-ok-bg: var(--hue-create-surface);
+  --chip-wait-bg: var(--surface-warn);
+  --chip-bad-bg: var(--nvf-red-surface);
+  --chip-info-bg: var(--hue-track-surface);
+  --chip-ai-bg: var(--ai-surface);
+  --chip-muted-bg: var(--neutral-150);
+
+  --chip-ok-fg: var(--hue-create);
+  --chip-wait-fg: var(--status-warning);
+  --chip-bad-fg: var(--nvf-red-deep);
+  --chip-info-fg: var(--hue-track);
+  --chip-ai-fg: var(--ai-ink);
+
+  --on-accent: #FFFFFF;
+
+  /* Zone aliases, so the shell reads one name whatever the area. */
+  --zone-accent: var(--page-hue, var(--brand-green-deep));
+  --zone-wash: var(--page-wash, var(--surface-app));
+  --zone-surface: var(--page-hue-surface, var(--neutral-100));
+  --zone-border: var(--page-hue-border, var(--border-subtle));
+
+  --focus: var(--brand-green);
+  --overlay: rgba(22, 25, 26, .45);
+
+  /* Type scale, in the design system web UI steps. */
+  --fs-1: 24px; --fs-2: 20px; --fs-3: 16px; --fs-4: 14px; --fs-5: 13px; --fs-6: 12px;
+  --lh: 1.5; --lh-tight: 1.25;
+  --font: var(--font-sans);
+
+  --s-1: var(--space-1); --s-2: var(--space-2); --s-3: var(--space-3); --s-4: var(--space-4);
+  --s-5: var(--space-5); --s-6: var(--space-6); --s-7: var(--space-12); --s-8: var(--space-16);
+
+  --r-card: var(--radius-lg);
+  --r-input: var(--radius-sm);
+  --r-chip: var(--radius-pill);
+
+  --shadow-1: var(--shadow-xs);
+  --shadow-2: var(--shadow-md);
+  --shadow-3: var(--shadow-lg);
+
+  --grid-row-h: 40px;
+  --grid-row-h-compact: 30px;
+  --rail-w: 236px;
+  --header-h: 56px;
+  --transition: var(--duration-fast) var(--ease-standard);
+}
+
+:root[data-theme="dark"] { --on-accent: #0B1210; --overlay: rgba(0, 0, 0, .6); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --on-accent: #0B1210; --overlay: rgba(0, 0, 0, .6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    transition-duration: .001ms !important;
+  }
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 8px; }

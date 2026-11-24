@@ -1,0 +1,10 @@
+[
+  {
+    "region": "IN",
+    "from": "INR",
+    "to": "USD",
+    "rate": 0.01162,
+    "effective_date": "2026-07-01",
+    "source": "PLACEHOLDER - confirm official rate source (human checkpoint)"
+  }
+]

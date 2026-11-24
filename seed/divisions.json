@@ -1,0 +1,27 @@
+[
+  {
+    "region": "IN",
+    "code": "LSG",
+    "name": "Life Science Group",
+    "short": "LSG",
+    "status": "CONFIGURED",
+    "note": "The division this platform was built against. Purposes, approval matrix and form template below are all LSG's.",
+    "lot_tracking": "OCCASIONAL",
+    "_lot_note": "Whether a line needs a lot is decided by the master data — a product with lots on file must have one picked. This field only says how often that is expected to bite, for the UI to set expectations.",
+    "sales_admin": null,
+    "matrix_group": "LSG",
+    "_sales_admin_note": "Per-row in the approval matrix since the August sheet: South is MSri Kirstin, East and West Mcknightsudiksha Uppal, North Kirsten Hickey. A division-wide default would now be wrong for three zones out of four, so there is none."
+  },
+  {
+    "region": "IN",
+    "code": "CDG",
+    "name": "Clinical Diagnostics Group",
+    "short": "CDG",
+    "status": "CONFIGURED",
+    "note": "Configured from the August approval sheet, which carries CDG’s own hierarchy: Sales Manager, then Divisional Head (Beauden Vasquez for Sales, Manus Ware for FAS), then Director and the finance partner by value. CDG’s field application specialists have no sales-admin review at all — the sheet says N/A rather than leaving it blank, and that is a different thing from a short chain. Purposes are shared with LSG, as Jorja confirmed the NVF format is unchanged. Its own product and inventory master data is still to arrive.",
+    "lot_tracking": "USUAL",
+    "sales_admin": null,
+    "matrix_group": "CDG",
+    "_pending": "Product and inventory master data (Jorja, \"we will share shortly\"). NIB request specifics are a separate discussion and are deliberately not modelled here."
+  }
+]

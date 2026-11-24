@@ -1,0 +1,9 @@
+[
+  {
+    "region": "IN",
+    "type": "NVF",
+    "pattern": "{region}-{type}-{year}-{seq:4}",
+    "next_seq": 1,
+    "year": 2026
+  }
+]

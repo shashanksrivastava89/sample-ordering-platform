@@ -1,0 +1,51 @@
+# Local data plane.
+#
+# The ERD calls Postgres non-negotiable, but ADC deploys this app without one — so the
+# database is a seam, not a hard dependency. Nothing here is required to run the app:
+# without DATABASE_URL it starts on MemoryRepo exactly as before.
+#
+#   docker compose up -d
+#
+# `npm run db:down` stops the container and keeps the data, which is usually what you
+# want and occasionally the opposite: a "fresh" restart still holds the old form template
+# and the old purpose rows, because bootstrap() hydrates from /seed only when the database
+# is empty. `npm run db:reset` drops the volume too, which is what makes a seed change
+# actually arrive.
+#   DATABASE_URL="postgres://nvf:nvf@127.0.0.1:15432/nvf?sslmode=disable" npm start
+#   #   (sslmode=disable because the local container serves no TLS)
+#
+# The port is deliberately non-default so this never collides with a Postgres someone
+# already runs — but on Windows it also has to stay out of Hyper-V's way. Hyper-V reserves
+# blocks of ports for its own dynamic use, and a container that bound one yesterday fails to
+# start today with "an attempt was made to access a socket in a way forbidden by its access
+# permissions".
+#
+# This has now been chosen badly twice. 55432 landed in a reserved block, so it moved to
+# 54321 — which landed in one too, because the reasoning was "high, but lower than the last
+# one" and the blocks are scattered rather than contiguous. The actual rule is simpler: those
+# reservations are carved out of the *ephemeral* range, which starts at 49152
+# (`Get-NetTCPSetting -SettingName Internet`). Anything comfortably below it cannot be taken.
+#
+# So: 15432. Not "a lower high port" — below the range those exclusions come from at all.
+# `netsh interface ipv4 show excludedportrange protocol=tcp` lists the current blocks.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: nvf-postgres
+    environment:
+      POSTGRES_USER: nvf
+      POSTGRES_PASSWORD: nvf
+      POSTGRES_DB: nvf
+    ports:
+      - "15432:5432"
+    volumes:
+      - nvf-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nvf -d nvf"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  nvf-pgdata:

@@ -1,0 +1,8 @@
+# Approval-level keys such as L3_fin_partner_A2 look like API keys to the generic rule; they are role identifiers.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "approval matrix role keys"
+regexTarget = "match"
+regexes = ['''L\d_[a-z_]+_A\d''']

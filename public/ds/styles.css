@@ -1,0 +1,6 @@
+/* Acme Design System — token manifest.
+   Imported by public/index.html exactly as "Sample Ordering v6.dc.html" imports it. */
+@import url("./tokens/colors.css");
+@import url("./tokens/typography.css");
+@import url("./tokens/spacing.css");
+@import url("./tokens/base.css");

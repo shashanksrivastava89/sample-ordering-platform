@@ -1,0 +1,255 @@
+[
+  {
+    "id": "src_products_in",
+    "region": "IN",
+    "dataset": "PRODUCT",
+    "name": "LSG Product List with List price",
+    "authority": "EXTERNAL_EXCEL",
+    "location": "Manual upload (steward console). OneDrive watcher activates once Files.Read consent is granted.",
+    "schedule": "weekly",
+    "mode": "FULL",
+    "key_fields": [
+      "product_code"
+    ],
+    "multi_fields": [],
+    "operation_column": "_op",
+    "mapping": {
+      "product_code": [
+        "product_code",
+        "Material",
+        "Material Number",
+        "Product Code",
+        "SKU"
+      ],
+      "description": [
+        "description",
+        "Material Description",
+        "Description",
+        "Product Description"
+      ],
+      "division": [
+        "division",
+        "Division",
+        "Business Unit"
+      ],
+      "category": [
+        "category",
+        "Category",
+        "Material Category",
+        "Product Hierarchy",
+        "Material Group"
+      ],
+      "list_price_inr": [
+        "list_price_inr",
+        "List Price",
+        "List Price INR",
+        "List Price 2026 (INR)",
+        "2026 List Price INR",
+        "Price",
+        "Net Price"
+      ],
+      "standard_cost_inr": [
+        "standard_cost_inr",
+        "Standard Cost",
+        "Std Cost",
+        "Standard Price",
+        "Moving Average Price",
+        "MAP",
+        "Cost"
+      ]
+    },
+    "required": [
+      "product_code",
+      "description"
+    ],
+    "numeric": [
+      "list_price_inr"
+    ],
+    "_multi_note": "One product code appears once per lot, identical but for the lot number. Lots collect rather than colliding; a blank lot column means the product is not lot tracked.",
+    "_standard_cost_note": "Not present in the file in hand. Declared so the column drops straight in when the updated product master arrives (Jorja, 20 Aug: \"we will share shortly\"). A product with no standard cost reports that rather than defaulting to zero.",
+    "_price_header_note": "Jorja's sheet heads this \"List Price 2026 (INR)\" with the text wrapped, so the cell carries a newline inside it. Header matching collapses whitespace; the year does not, so a 2027 file will need the alias widened — the blanking guard in core/sync.js will refuse it and say so rather than emptying the column.",
+    "division": "LSG"
+  },
+  {
+    "id": "src_products_cdg_in",
+    "region": "IN",
+    "dataset": "PRODUCT",
+    "name": "CDG Product List with Price",
+    "authority": "EXTERNAL_EXCEL",
+    "location": "Manual upload (steward console). Maintained by the CDG team; shared by Gogan Boylan, 8 Sep.",
+    "schedule": "weekly",
+    "mode": "FULL",
+    "key_fields": [
+      "product_code"
+    ],
+    "multi_fields": [],
+    "operation_column": "_op",
+    "mapping": {
+      "product_code": [
+        "product_code",
+        "Material",
+        "Material Number",
+        "Product Code",
+        "SKU"
+      ],
+      "description": [
+        "description",
+        "Material Description",
+        "Description",
+        "Product Description"
+      ],
+      "division": [
+        "division",
+        "Division",
+        "Business Unit"
+      ],
+      "category": [
+        "category",
+        "Category",
+        "Material Category",
+        "Product Hierarchy",
+        "Material Group"
+      ],
+      "list_price_inr": [
+        "list_price_inr",
+        "List Price",
+        "List Price INR",
+        "List Price 2026 (INR)",
+        "2026 List Price INR",
+        "Price",
+        "Net Price"
+      ],
+      "standard_cost_inr": [
+        "standard_cost_inr",
+        "Standard Cost",
+        "Std Cost",
+        "Standard Price",
+        "Moving Average Price",
+        "MAP",
+        "Cost"
+      ]
+    },
+    "required": [
+      "product_code",
+      "description"
+    ],
+    "numeric": [
+      "list_price_inr"
+    ],
+    "_multi_note": "One product code appears once per lot, identical but for the lot number. Lots collect rather than colliding; a blank lot column means the product is not lot tracked.",
+    "_scope_note": "A second full feed for the same dataset. Each retires only the rows it last wrote — see the FULL deactivation block in core/sync.js — so uploading one catalogue no longer withdraws the other.",
+    "_pack_size_note": "The CDG sheet carries a Pack Size column. A product record has no field for it and nobody has asked for one; per-item pack size is already a line attribute on the purposes that want it.",
+    "division": "CDG"
+  },
+  {
+    "id": "src_customers_in",
+    "region": "IN",
+    "dataset": "CUSTOMER",
+    "name": "Customer_General_Data_Master",
+    "authority": "EXTERNAL_EXCEL",
+    "location": "Manual upload (steward console). OneDrive watcher activates once Files.Read consent is granted.",
+    "schedule": "weekly",
+    "mode": "FULL",
+    "_key_note": "Code plus role: one SAP code can be both a sold-to and a ship-to with different addresses (ERD 7).",
+    "key_fields": [
+      "customer_code",
+      "kind"
+    ],
+    "_multi_note": "The general-data extract carries one row per contact, so a customer with two addresses appears twice. Emails collect rather than colliding.",
+    "multi_fields": [
+      "emails"
+    ],
+    "operation_column": "_op",
+    "mapping": {
+      "customer_code": [
+        "Customer Code",
+        "customer_code",
+        "Customer",
+        "Kunnr"
+      ],
+      "kind": [
+        "Partner Function",
+        "Partner function",
+        "Role",
+        "kind"
+      ],
+      "name": [
+        "Customer Name",
+        "customer_name",
+        "Name 1",
+        "name"
+      ],
+      "name2": [
+        "Name (field 2)",
+        "Name 2",
+        "name2"
+      ],
+      "street": [
+        "Street",
+        "Address",
+        "street"
+      ],
+      "city": [
+        "City",
+        "city"
+      ],
+      "postal_code": [
+        "Postal Code",
+        "PIN",
+        "Pin Code",
+        "postal_code"
+      ],
+      "state": [
+        "Region",
+        "State",
+        "state"
+      ],
+      "country": [
+        "Country of origin_x",
+        "Country",
+        "country"
+      ],
+      "email": [
+        "E-Mail Address",
+        "Email",
+        "email"
+      ],
+      "gst": [
+        "GST Number",
+        "GSTIN",
+        "gst"
+      ],
+      "pan": [
+        "PAN Number",
+        "PAN",
+        "pan"
+      ],
+      "classification": [
+        "Customer classific.",
+        "Customer Classification",
+        "classification"
+      ],
+      "customer_group": [
+        "Customer group",
+        "customer_group"
+      ],
+      "terms_of_payment": [
+        "Terms of Payment",
+        "terms_of_payment"
+      ],
+      "account_group": [
+        "Account group",
+        "account_group"
+      ],
+      "customer_group_1": [
+        "Customer group 1",
+        "customer_group_1"
+      ]
+    },
+    "required": [
+      "customer_code",
+      "name"
+    ],
+    "numeric": []
+  }
+]
